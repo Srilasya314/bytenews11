@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="text-center">
+  <div class="p-5 bg-white shadow rounded">
+    <h1 class="display-4 text-primary mb-3">Welcome to <strong>ByteNews</strong></h1>
+    <p class="lead">Your personalized daily news feed</p>
+    <a class="btn btn-lg btn-primary mt-4" href="{% url 'news:article_list' %}">View Articles →</a>
+  </div>
+</div>
+{% endblock %}
